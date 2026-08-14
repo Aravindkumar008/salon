@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Zelvana Beauty Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+.navbar {
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    margin-left: 15px;
+    font-weight: 500;
+}
+
+
+
+
+.hero {
+    min-height: 100vh;
+    padding-top: 120px;
+    display: flex;
+    align-items: center;
+    background: #fdf4f4;
+    
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    display: block;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.small-title {
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero-img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+
+.services {
+    background: #fdf4f4;
+}
+
+.service-card {
+    background: white;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.service-card h4 {
+    font-weight: bold;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.service-card h5 {
+    font-weight: bold;
+}
+
+
+
+.gallery-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+
+
+.appointment {
+    background: #fdf4f4;
+}
+
+.appointment-form {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.appointment-form label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+    padding: 12px;
+}
+
+
+
+
+.contact {
+    background: #222;
+    color: white;
+}
+
+.contact .small-title {
+    color: white;
+}
+
+
+
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding-top: 120px;
+        padding-bottom: 60px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-img {
+        height: 400px;
+        margin-top: 40px;
+    }
+
+    .about h2,
+    .services h2,
+    #gallery h2,
+    .appointment h2,
+    .contact h2 {
+        font-size: 32px;
+    }
+
+    .gallery-img {
+        height: 250px;
+    }
+
+    .appointment-form {
+        padding: 20px;
+    }
+
+}
+button{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin: 9px;
+    border-radius: 10px;
+    margin-left: 110px;
+   
+}
+
+button:hover{
+    background-color: lightblue;
+    color: black;
+}
+    </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand logo" href="#">Zelvana</a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="btn btn-dark ms-lg-3" href="#appointment">
+                        Book Now
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+<br>
+<br>
+<br>
+
+<section id="home" class="hero">
+
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 hero-text">
+
+                <p class="small-title">WELCOME TO Zelvana</p>
+
+                <h1>
+                   Your Beauty
+                    <span>Your Signature</span>
+                </h1>
+
+                
+
+<h4>“Where confidence meets elegance.”</h4>
+
+<p>Zelvana Beauty Studio is a modern beauty destination designed to bring out your unique style. From stunning hair transformations and flawless makeup to relaxing skincare and nail care, we create personalized beauty experiences in a comfortable and elegant space.
+
+Look beautiful. Feel confident. Be Zelvana. 💫
+                </p>
+
+                <a href="#appointment" class="btn btn-dark btn-lg">
+                    Book Appointment
+                </a>
+
+            </div>
+
+            <div class="col-lg-6">
+                <img src="f1.jpg"
+                     class="img-fluid hero-img"
+                     alt="Beauty Salon">
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<br>
+<Br>
+
+
+
+
+<section id="services" class="services py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="small-title">Our Service and Special</p>
+            <h2>Beauty & Wellness</h2>
+            <p>
+                Professional treatments to make you look and feel amazing.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <img src="s1.jpg" alt="Hair Styling">
+                    <div class="p-4">
+                        <h4 class="text-center">Hair Styling</h4>
+                        <p>
+                            Haircuts, styling, coloring and treatments
+                            by our professional stylists.
+                        </p>
+                        <h5 class="text-center" >From ₹499</h5>
+                    </div>
+                    <a href="book1.html"><button class="text-center">Booking Now__</button></a>
+                    <br>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <img src="s2.jpg" alt="Facial">
+                    <div class="p-4">
+                        <h4 class="text-center">Facial & Skin Care</h4>
+                        <p>
+                            Refresh your skin with our relaxing
+                            facial and skincare treatments.
+                        </p>
+                        <h5 class="text-center">From ₹699</h5>
+                    </div>
+                    <a href="book2.html"><button class="text-center">Booking Now__</button></a>
+                </div>
+            </div>
+
+           
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <img src="s3.jpg" alt="Nail Care">
+                    <div class="p-4">
+                        <h4 class="text-center">Nail Care</h4>
+                        <p>
+                            Beautiful manicures, pedicures and
+                            stylish nail treatments.
+                        </p>
+                        <h5 class="text-center">From ₹399</h5>
+                    </div>
+                    <a href="book3.html"><button class="text-center">Booking Now__</button></a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <img src="s4.jpg" alt="Makeup">
+                    <div class="p-4">
+                        <h4 class="text-center">Makeup</h4>
+                        <p>
+                            Glamorous makeup for parties,
+                            events and special occasions.
+                        </p>
+                        <h5 class="text-center">From ₹999</h5>
+                    </div>
+                    <a href="book4.html"><button class="text-center">Booking Now__</button></a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <img src="s5.jpg" alt="Bridal Makeup">
+                    <div class="p-4">
+                        <h4 class="text-center">Bridal Makeup</h4>
+                        <p>
+                            Elegant bridal looks designed specially
+                            for your memorable day.
+                        </p>
+                        <h5 class="text-center">From ₹4999</h5>
+                    </div>
+                    <a href="book5.html"><button class="text-center">Booking Now__</button></a>
+                </div>
+            </div>
+
+           
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <img src="s6.jpg" alt="Spa">
+                    <div class="p-4">
+                        <h4 class="text-center">Spa & Relaxation</h4>
+                        <p>
+                            Relax your body and mind with our
+                            soothing wellness treatments.
+                        </p>
+                        <h5 class="text-center">From ₹899</h5>
+                    </div>
+                    <a href="book6.html"><button class="text-center">Booking Now__</button></a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="gallery" class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="small-title">OUR GALLERY</p>
+            <h2>Beauty Inspiration</h2>
+        </div>
+
+        <div class="row g-3">
+
+            <div class="col-md-4">
+                <img src="g1.jpg"
+                     class="img-fluid gallery-img"
+                     alt="Salon Gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img src="g2.jpg"
+                     class="img-fluid gallery-img"
+                     alt="Salon Gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img src="g3.jpg"
+                     class="img-fluid gallery-img"
+                     alt="Salon Gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img src="g5.jpg"
+                     class="img-fluid gallery-img"
+                     alt="Salon Gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img src="s1.jpg"
+                     class="img-fluid gallery-img"
+                     alt="Salon Gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img src="s3.jpg"
+                     class="img-fluid gallery-img"
+                     alt="Salon Gallery">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Appointment -->
+<section id="appointment" class="appointment py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <p class="small-title">BOOK YOUR VISIT</p>
+            <h2>Make an Appointment of Your General makeup</h2>
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <form class="appointment-form">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <label>Your Name</label>
+                            <input type="text"
+                                   class="form-control"
+                                   placeholder="Enter your name">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label>Phone Number</label>
+                            <input type="tel"
+                                   class="form-control"
+                                   placeholder="Enter phone number">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label>Select Service</label>
+
+                            <select class="form-select">
+                                <option>Hair Styling</option>
+                                <option>Facial & Skin Care</option>
+                                <option>Nail Care</option>
+                                <option>Makeup</option>
+                                <option>Bridal Makeup</option>
+                                <option>Spa & Relaxation</option>
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-6">
+                            <label>Date</label>
+                            <input type="date"
+                                   class="form-control">
+                        </div>
+
+                        <div class="col-12">
+                            <label>Message</label>
+                            <textarea class="form-control"
+                                      rows="4"
+                                      placeholder="Any special request?"></textarea>
+                        </div>
+
+                        <div class="col-12 text-center">
+                            <button type="submit"
+                                    class="btn btn-dark px-5">
+                                Book Appointment
+                            </button>
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+
+    <div class="container">
+
+        <div class="text-center">
+
+            <p class="small-title">GET IN TOUCH</p>
+
+            <h2>Visit Zelvana Beauty Studio</h2>
+
+            <p>📍 Coimbatore, Tamil Nadu</p>
+            <p>📞 +91 9765398740</p>
+            <p>✉️ hello@Zelvana.com</p>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+    <p>© 2026 Zelvana Beauty Studio. All Rights Reserved.</p>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
